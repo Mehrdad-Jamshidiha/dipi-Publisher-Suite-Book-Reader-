@@ -4,7 +4,6 @@
   <p><b>Decentralized, Zero-Knowledge Digital Publishing &amp; Content Protection</b></p>
 
   <p>
-    <img src="https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge" alt="License" />
     <img src="https://img.shields.io/badge/Platform-Android%20%7C%20Windows-green.svg?style=for-the-badge" alt="Platforms" />
     <img src="https://img.shields.io/badge/Cryptography-AES--256--GCM-red.svg?style=for-the-badge" alt="Cryptography" />
     <img src="https://img.shields.io/badge/Infrastructure-Federated%20Edge%20(Free)-orange.svg?style=for-the-badge" alt="Infrastructure" />
@@ -382,9 +381,3 @@
 </ul>
 
 <hr />
-
-<h2>📄 License</h2>
-
-<p>
-  This project is distributed under the <b>MIT License</b>.
-</p>
